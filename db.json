@@ -1,0 +1,27 @@
+{
+  "barbers": [
+    {
+      "name": "Libby Olsen",
+      "type": "رجالي",
+      "phone1": "+1 (647) 689-2489",
+      "phone2": "+1 (221) 447-6609",
+      "address": "Et non facere ab ist",
+      "map": "Velit aute aut duis ",
+      "desc": "Molestiae ipsum volu",
+      "notes": "Minima dolorum incid",
+      "id": "egUWrIvsB1U"
+    },
+    {
+      "name": "",
+      "type": "رجالي",
+      "phone1": "",
+      "phone2": "",
+      "address": "",
+      "map": "",
+      "desc": "",
+      "notes": "",
+      "id": "9cczgTf-0Ik"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
